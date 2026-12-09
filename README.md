@@ -59,8 +59,10 @@ Sección para consultar el contenido culinario organizado.
 
 ### Requisitos
 
-- Node.js.
+- Node.js 18 o superior.
 - npm.
+
+**Nota sobre las dependencias:** el `package.json` de esta versión define los comandos de Vite, pero no declara Vite como dependencia. El siguiente paso lo añade al entorno del proyecto antes de iniciar el servidor.
 
 ### Ejecutar localmente
 
@@ -71,8 +73,11 @@ git clone https://github.com/KevPatterson/Proyecto-Web-Frontend-Gesti-n-de-Recet
 # Entrar en el proyecto
 cd Proyecto-Web-Frontend-Gesti-n-de-Recetas-de-Comida
 
-# Instalar dependencias
+# Instalar las dependencias declaradas
 npm install
+
+# Añadir Vite, requerido por los scripts del package.json
+npm install --save-dev vite
 
 # Iniciar Vite
 npm run dev
