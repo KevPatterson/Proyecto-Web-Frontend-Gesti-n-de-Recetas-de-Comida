@@ -1,21 +1,105 @@
-# Gestión de Recetas de Comida
+<div align="center">
 
-<p>
-El proyecto consiste en el diseño y desarrollo de una aplicación web que permita la publicación, búsqueda y gestión de recetas de cocina. Los usuarios podrán interactuar a través de valoraciones, comentarios y categorías, mientras que un rol de moderador supervisará y gestionará las publicaciones y usuarios.
+# 🍽️ Gestión de Recetas de Comida
 
-La plataforma estará diseñada para fomentar la interacción entre usuarios, ofreciendo herramientas intuitivas y funcionalidades avanzadas como búsqueda avanzada, control de publicaciones y moderación de contenido.
-</p>
+### Proyecto académico de desarrollo frontend
 
-##Tecnologías utilizadas: 
-- HTML
-- CSS
-- Js
-- Boostrap
-- JQuery
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/es/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/es/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/es/docs/Web/JavaScript)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 
-###Objetivo General
+**Interfaz web para explorar, buscar y organizar recetas de cocina.**
 
-Ofrecer una plataforma web segura y accesible para compartir y buscar recetas de cocina, promoviendo la interacción entre usuarios y garantizando la calidad de las publicaciones mediante un sistema de moderación.
+</div>
 
+---
 
-####Fin
+## Descripción
+
+Proyecto académico centrado en la experiencia frontend de una plataforma de recetas. La propuesta organiza el contenido en secciones informativas, un formulario para agregar recetas y una vista de libro de recetas.
+
+El diseño busca facilitar la exploración de preparaciones culinarias y presentar la información de forma clara.
+
+## Secciones de la interfaz
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 🏠 Inicio
+Página principal con navegación y presentación del proyecto.
+
+### 👥 Equipo
+Sección informativa sobre el equipo de desarrollo.
+
+</td>
+<td width="50%" valign="top">
+
+### 📝 Agregar recetas
+Vista destinada a introducir información de nuevas recetas.
+
+### 📖 Libro de recetas
+Sección para consultar el contenido culinario organizado.
+
+</td>
+</tr>
+</table>
+
+## Tecnologías
+
+- **HTML5:** estructura de las páginas.
+- **CSS3:** estilos y adaptación visual.
+- **JavaScript:** comportamiento e interacciones.
+- **Bootstrap:** componentes y diseño de interfaz.
+- **MDB UI Kit:** dependencia declarada por el proyecto.
+- **Vite:** servidor de desarrollo y compilación.
+
+## 🚀 Instalación
+
+### Requisitos
+
+- Node.js.
+- npm.
+
+### Ejecutar localmente
+
+~~~bash
+# Clonar el repositorio
+git clone https://github.com/KevPatterson/Proyecto-Web-Frontend-Gesti-n-de-Recetas-de-Comida.git
+
+# Entrar en el proyecto
+cd Proyecto-Web-Frontend-Gesti-n-de-Recetas-de-Comida
+
+# Instalar dependencias
+npm install
+
+# Iniciar Vite
+npm run dev
+~~~
+
+Utiliza la dirección local que indique Vite en la terminal.
+
+### Scripts disponibles
+
+~~~bash
+npm run dev      # Servidor de desarrollo
+npm run build    # Compilación de producción
+npm run serve    # Vista previa del build
+~~~
+
+## Alcance del proyecto
+
+Este repositorio corresponde a la parte frontend del proyecto académico. La presencia de formularios o vistas de gestión no implica por sí sola que exista un backend, autenticación o persistencia remota conectada.
+
+## Repositorio
+
+[Ver código fuente](https://github.com/KevPatterson/Proyecto-Web-Frontend-Gesti-n-de-Recetas-de-Comida)
+
+---
+
+<div align="center">
+
+Desarrollado por **[Kevin Reinaldo Patterson Forján](https://github.com/KevPatterson)**
+
+</div>
